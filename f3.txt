@@ -1,1 +1,2 @@
-Change in branch B 
+Change in branch B
+Change in A - step3
